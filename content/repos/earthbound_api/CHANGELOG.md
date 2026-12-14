@@ -1,3 +1,10 @@
+# [1.37.0](https://github.com/jmsutorus/earthbound_api/compare/v1.36.0...v1.37.0) (2026-12-14)
+
+
+### Features
+
+* **privacy:** private by default; AI tools can no longer publish ([11bc4b1](https://github.com/jmsutorus/earthbound_api/commit/11bc4b1245c93266be48493c57e0ba33872c20d7))
+
 # [1.36.0](https://github.com/jmsutorus/earthbound_api/compare/v1.35.1...v1.36.0) (2026-12-14)
 
 
