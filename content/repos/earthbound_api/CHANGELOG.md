@@ -1,3 +1,10 @@
+## [1.35.1](https://github.com/jmsutorus/earthbound_api/compare/v1.35.0...v1.35.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **people:** return relationship_type_id as a number ([3979bfc](https://github.com/jmsutorus/earthbound_api/commit/3979bfc0311f6a32fd96d72594a78a9450dc710f))
+
 # [1.35.0](https://github.com/jmsutorus/earthbound_api/compare/v1.34.0...v1.35.0) (2026-11-07)
 
 
