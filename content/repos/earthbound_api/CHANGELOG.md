@@ -1,3 +1,10 @@
+# [1.36.0](https://github.com/jmsutorus/earthbound_api/compare/v1.35.1...v1.36.0) (2026-12-14)
+
+
+### Features
+
+* **public:** add public event endpoint; restore relationshipTypeName ([9a1968b](https://github.com/jmsutorus/earthbound_api/commit/9a1968b94979de6a920cc0bf270191d29c3ce85c))
+
 ## [1.35.1](https://github.com/jmsutorus/earthbound_api/compare/v1.35.0...v1.35.1) (2026-12-14)
 
 
