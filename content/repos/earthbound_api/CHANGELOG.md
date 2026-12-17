@@ -1,3 +1,10 @@
+# [1.38.0](https://github.com/jmsutorus/earthbound_api/compare/v1.37.0...v1.38.0) (2026-12-17)
+
+
+### Features
+
+* **curations:** add written year summary endpoint ([2efb33a](https://github.com/jmsutorus/earthbound_api/commit/2efb33aa593b16076376cd0b9b4c7bbe0247a794))
+
 # [1.37.0](https://github.com/jmsutorus/earthbound_api/compare/v1.36.0...v1.37.0) (2026-12-14)
 
 
